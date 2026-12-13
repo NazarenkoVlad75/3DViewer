@@ -1,0 +1,20 @@
+# Файли компіляції
+*.exe
+*.o
+*.obj
+*.dll
+*.lib
+*.a
+
+# Папки збірки
+build/
+cmake-build-*/
+out/
+
+# Налаштування IDE
+.vscode/
+.idea/
+
+# Тимчасові файли
+*.log
+*.tmp
